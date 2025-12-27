@@ -1,0 +1,31 @@
+{
+    "name": "nuxt-app",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "build": "nuxt build",
+        "dev": "nuxt dev",
+        "generate": "nuxt generate",
+        "preview": "nuxt preview",
+        "postinstall": "nuxt prepare"
+    },
+    "dependencies": {
+        "@ephox/sand": "^6.0.10",
+        "@tailwindcss/vite": "^4.0.9",
+        "defu": "^6.1.4",
+        "framework7": "^8.3.4",
+        "framework7-vue": "^8.3.4",
+        "nuxt": "^3.15.1",
+        "tailwindcss": "^4.0.9",
+        "vue": "latest",
+        "vue-router": "latest"
+    },
+    "devDependencies": {
+        "@nuxt/eslint": "1.1.0",
+        "@tauri-apps/cli": "^2.2.2",
+        "eslint": "^9.21.0",
+        "type-fest": "^4.37.0",
+        "typescript": "^5.8.2"
+    },
+    "packageManager": "pnpm@9.12.1+sha512.e5a7e52a4183a02d5931057f7a0dbff9d5e9ce3161e33fa68ae392125b79282a8a8a470a51dfc8a0ed86221442eb2fb57019b0990ed24fab519bf0e1bc5ccfc4"
+}
